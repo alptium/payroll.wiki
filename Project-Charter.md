@@ -114,6 +114,7 @@ This section describes the key roles supporting the project.
 
 **Internal:** 
 -	Owners; Human resources – employees; Management.
+
 **External:** 
 
 -	Republic Fund for Pension and Disability Insurance; Banks; Social Insurance Institute; Health Insurance Institute.
