@@ -49,9 +49,9 @@ The following are the requirements that are necessary for the viability of the p
 
 4. Human resources:
 
-- Employees who will complement the database and use it for payroll calculation and automatic filling in the form;
+     - Employees who will complement the database and use it for payroll calculation and automatic filling in the form;
 
-- Developers who will maintain and improve the application.
+     - Developers who will maintain and improve the application.
 
  ## **4	DURATION**
 
@@ -100,13 +100,13 @@ This section describes the key roles supporting the project.
 
 •	Project Lead - Manages the business case and project team – Marija Bircevic
 
-•	Java Developer - Provides software support for the project – Marija Bircevic
+•	Java Developer - Provides software developing for the project – Marija Bircevic
 
-•	Database Developer - Provides database support - Marija Bircevic
+•	Database Developer - Provides database developing - Marija Bircevic
 
-•	Java Developer - Provides software support for the project – Bojana Lucic
+•	Java Developer - Provides software developing for the project – Bojana Lucic
 
-•	Database Developer - Provides database support - Bojana Lucic
+•	Database Developer - Provides database developing - Bojana Lucic
 
 •	Project Advisor - Provides project advisement and support - Valentina Cupac
 
