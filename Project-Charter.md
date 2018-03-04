@@ -113,8 +113,7 @@ This section describes the key roles supporting the project.
 **6.2	STAKEHOLDERS (INTERNAL AND EXTERNAL)**
 
 **Internal:** 
--	Owners; Human resources – employees; Management; Developers who maintain application.
-
+-	Owners; Human resources – employees; Management.
 **External:** 
 
 -	Republic Fund for Pension and Disability Insurance; Banks; Social Insurance Institute; Health Insurance Institute.
