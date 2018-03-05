@@ -10,12 +10,9 @@ It is created during the Initiating Phase of the project.
 
 ### **2	PROJECT AND PRODUCT OVERVIEW**
 
-The goal of this project is to develop and implement a new payroll system for use in ___ company. The purpose of the Payroll project is to improve the timeliness and accuracy of payroll operations trought improving efficiencies across all departments by reducing payroll cycle time and minimizing staffing required for payroll operations. 
- 
-The project deliverables shall include payroll system design, all coding, testing, implementation of an integrated system for use with existing IT infrastructure, and a user’s guide.  
+The goal of this project is to develop and implement a new payroll system for use in companies. The purpose of the Payroll project is to improve the timeliness and accuracy of payroll operations trought improving efficiencies across all departments by reducing payroll cycle time and minimizing staffing required for payroll operations.
 
-The objectives of the Payroll project are to reduce payroll cycle time by 30% and reduce payroll staffing by 20%.  
-It reduce manual approvals…
+The project deliverables shall include payroll system design, all coding, testing, implementation of an integrated system for use with existing IT infrastructure, and a user’s guide.  
 
 ### **3	SCOPE**
 
