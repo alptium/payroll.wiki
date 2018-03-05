@@ -30,17 +30,20 @@ This program will improve the efficiency and accuracy of reporting throughout th
 
 This section describes the key roles supporting the project.
 
-• Project Lead - Manages the business case and project team – Marija Bircevic
+|     **Marija Bircevic**     |      **Bojana Lucic**       |     **Valentina Cupac**    |
+| --------------------------- |:---------------------------:| --------------------------:|
+|         Project Lead        |     Java Developer          |    Project Advisor         |
+|          Java Developer     |       Database Developer    |                            |
+|       Database Developer    |                             |                            |
+------------------------------------------------------------------------------------------
 
-• Java Developer - Provides software developing for the project – Marija Bircevic
+• Project Lead - Manages the business case and project team.
 
-• Database Developer - Provides database developing - Marija Bircevic
+• Java Developer - Provides software developing for the project.
 
-• Java Developer - Provides software developing for the project – Bojana Lucic
+• Database Developer - Provides database developing.
 
-• Database Developer - Provides database developing - Bojana Lucic
-
-• Project Advisor - Provides project advisement and support - Valentina Cupac
+• Project Advisor - Provides project advisement and support.
 
 **3.	PROJECT OVERVIEW**
 
@@ -76,11 +79,15 @@ For complete records of employees, it is necessary to enter the data in the data
 
 **3.4.	Major Project Milestones**
 
-**• 03.03.2018 – 10.03.2018.** -PROJECT PLAN, REQUIREMENTS ANALYSIS, UI MOCKUPS, ARCHITECTURE, UML, BEGIN PROGRAMMING;
-
-**• 10.03.2018 – 31.05.2018.** -LOGIC LAYER, PRESENTATION LAYER, DATE BASE LAYER, TESTING;
-
-**• 31.05.2018 – 30.06.2018.** -TESTING, LAST FIXES, PROJECT DEMO.
+| **03.03.2018 – 10.03.2018.**| **10.03.2018 – 31.05.2018.**|**31.05.2018 – 30.06.2018.**|
+| --------------------------- |:---------------------------:| --------------------------:|
+|          PROJECT PLAN       |         LOGIC LAYER         |             TESTING        |
+|     REQUIREMENTS ANALYSIS   |     PRESENTATION LAYER      |            LAST FIXES      |
+|           UI MOCKUPS        |        DATE BASE LAYER      |           PROJECT DEMO     |
+|          ARCHITECTURE       |            TESTING          |                            |
+|               UML           |                             |                            |
+|       BEGIN PROGRAMMING     |                             |                            |
+------------------------------------------------------------------------------------------
 
 **4.	COST BENEFIT ANALYSIS**
 
