@@ -81,12 +81,12 @@ For complete records of employees, it is necessary to enter the data in the data
 
 | **03.03.2018 – 10.03.2018.**| **10.03.2018 – 31.05.2018.**|**31.05.2018 – 30.06.2018.**|
 | --------------------------- |:---------------------------:| --------------------------:|
-|          PROJECT PLAN       |         LOGIC LAYER         |             TESTING        |
-|     REQUIREMENTS ANALYSIS   |     PRESENTATION LAYER      |            LAST FIXES      |
-|           UI MOCKUPS        |        DATE BASE LAYER      |           PROJECT DEMO     |
-|          ARCHITECTURE       |            TESTING          |                            |
+|          Project plan       |         Logic layer         |             Testing        |
+|     Requirements analysis   |     Presentation layer      |            Last fixes      |
+|           UI Mosckup        |        Date base layer      |           Project demo     |
+|          Architceture       |            Testing          |                            |
 |               UML           |                             |                            |
-|       BEGIN PROGRAMMING     |                             |                            |
+|       Begin programming     |                             |                            |
 ------------------------------------------------------------------------------------------
 
 **4.	COST BENEFIT ANALYSIS**
