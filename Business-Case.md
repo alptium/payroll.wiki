@@ -1,4 +1,4 @@
-**EXECUTIVE SUMMARY**
+# **EXECUTIVE SUMMARY**
 ------------------------------------------------------------------------------------------------------------------------
 
 The primary function of this program is the payroll in companies. Based on a comprehensive database in which information on employees will be collected, automatic calculation of salaries will be made, as well as automatic filling out of the form.
@@ -29,7 +29,7 @@ This program will improve the efficiency and accuracy of reporting throughout th
 
 •	Automatic filling of forms.
 
-**BUSINESS CASE ANALYSIS TEAM**
+# **BUSINESS CASE ANALYSIS TEAM**
 ------------------------------------------------------------------------------------------------------------------------
 
 This section describes the key roles supporting the project.
@@ -49,7 +49,7 @@ This section describes the key roles supporting the project.
 
 • Project Advisor - Provides project advisement and support.
 
-**PROJECT OVERVIEW**
+# **PROJECT OVERVIEW**
 ------------------------------------------------------------------------------------------------------------------------
 
 The Alptium Payroll project charter containes and tracks the necessary information required by decision maker(s) to approve the project for funding. It also helps executives see the business value of the project and it gives them a sense of purpose and direction from start to end.
@@ -85,7 +85,7 @@ The program is being developed with the aim of automatic salary calculation and 
 For complete records of employees, it is necessary to enter the data in the database that were registered prior to the installation of this program.
 
 
-**Major Project Milestones**
+# **Major Project Milestones**
 ------------------------------------------------------------------------------------------------------------------------
 
 | **03.03.2018 – 10.03.2018.**| **10.03.2018 – 31.05.2018.**|**31.05.2018 – 30.06.2018.**|
@@ -98,7 +98,7 @@ For complete records of employees, it is necessary to enter the data in the data
 |       Begin programming     |                             |                            |
 ------------------------------------------------------------------------------------------
 
-**COST BENEFIT ANALYSIS**
+# **COST BENEFIT ANALYSIS**
 ------------------------------------------------------------------------------------------------------------------------
 
 This project has a major benefit in reducing human resources and automating processes that are handled manually. In addition to the reduction in workforce, this program will allow accurate record of working time and payroll calculation, as well as work experience.
