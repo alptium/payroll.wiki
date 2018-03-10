@@ -1,6 +1,7 @@
-### **1	INTRODUCTION**
+# **INTRODUCTION**
+--------------------------------------------------------------------------------------------------------------------------
 
-**1.1	PURPOSE OF PROJECT CHARTER**
+**PURPOSE OF PROJECT CHARTER**
 
 The Alptium Payroll project charter containes and tracks the necessary information required by decision maker(s) to approve the project for funding.  It also helps executives see the business value of the project and it gives them a sense of purpose and direction from start to end. 
 
@@ -8,15 +9,16 @@ The project plan will include: project and product overview, scope statement, sc
 
 It is created during the Initiating Phase of the project.
 
-### **2	PROJECT AND PRODUCT OVERVIEW**
+**PROJECT AND PRODUCT OVERVIEW**
 
 The goal of this project is to develop and implement a new payroll system for use in companies. The purpose of the Payroll project is to improve the timeliness and accuracy of payroll operations trought improving efficiencies across all departments by reducing payroll cycle time and minimizing staffing required for payroll operations.
 
 The project deliverables shall include payroll system design, all coding, testing, implementation of an integrated system for use with existing IT infrastructure, and a user’s guide.  
 
-### **3	SCOPE**
+# **SCOPE**
+--------------------------------------------------------------------------------------------------------------------------
 
-**3.1	OBJECTIVES**
+**OBJECTIVES**
 
 Conventional payroll processing involves a lot of manual work which is a very time consuming process for the HR Team & Accounts/Finance Team.
 
@@ -34,32 +36,33 @@ The objectives of the Alptium Finance are as follows:
 
 •	Automatic filling of forms.
 
-**3.2	HIGH-LEVEL REQUIREMENTS**
+**HIGH-LEVEL REQUIREMENTS**
 
 The following are the requirements that are necessary for the viability of the project:
 
-1. Database (employee information);
+*  Database (employee information);
 
-2. Payroll program;
+*  Payroll program;
 
-3. Program for automatic filling of forms;
+*  Program for automatic filling of forms;
 
-4. Human resources:
+*  Human resources:
 
-     - Employees who will complement the database and use it for payroll calculation and automatic filling in the form;
+     *  Employees who will complement the database and use it for payroll calculation and automatic filling in the form;
 
-     - Developers who will maintain and improve the application.
+     *  Developers who will maintain and improve the application.
 
- ## **4	DURATION**
+# **DURATION**
+--------------------------------------------------------------------------------------------------------------------------
 
-**4.1	TIMELINE**
+**TIMELINE**
 
 |       **February**          | **March, April, May**       |          **June**          |
 | --------------------------- |:---------------------------:| --------------------------:|
 |          Project plan       |  Programming and testing    |  Testing and Last Fixes    |
 ------------------------------------------------------------------------------------------
 
-**4.2 EXECUTIVE MILESTONES** 
+**EXECUTIVE MILESTONES** 
 
 | **03.03.2018 – 10.03.2018.**| **10.03.2018 – 31.05.2018.**|**31.05.2018 – 30.06.2018.**|
 | --------------------------- |:---------------------------:| --------------------------:|
@@ -71,9 +74,10 @@ The following are the requirements that are necessary for the viability of the p
 |       Begin programming     |                             |                            |
 ------------------------------------------------------------------------------------------	
 
-### **5	ASSUMPTIONS, CONSTRAINTS AND RISKS**
+# **ASSUMPTIONS, CONSTRAINTS AND RISKS**
+--------------------------------------------------------------------------------------------------------------------------
 
-**5.1	ASSUMPTIONS**
+**ASSUMPTIONS**
 
 The program is being developed with the aim of automatic salary calculation and filling in the form, using data from the database.
 
@@ -81,17 +85,17 @@ The program is being developed with the aim of automatic salary calculation and 
 
 2. It is assumed that the data entered into the database is true.
 
-**5.2	CONSTRAINTS**
+**CONSTRAINTS**
 
 For complete records of employees, it is necessary to enter the data in the database that were registered prior to the installation of this program. 
 
-**5.3	RISKS**
+**RISKS**
 
 High level risks for this project include ensuring implementation is completed without impacting ongoing payroll operations and ensuring there are no issues with migrating payroll accounts from the legacy system to the new system.  
 
-### **6	PROJECT ORGANIZATION**
+# **PROJECT ORGANIZATION**
 
-**6.1	ROLES AND RESPONSIBILITIES**
+**ROLES AND RESPONSIBILITIES**
 
 This section describes the key roles supporting the project. 
 
@@ -102,15 +106,15 @@ This section describes the key roles supporting the project.
 |       Database Developer    |                             |                            |
 ------------------------------------------------------------------------------------------
 
-• Project Lead - Manages the business case and project team.
+*  Project Lead - Manages the business case and project team.
 
-• Java Developer - Provides software developing for the project.
+*  Java Developer - Provides software developing for the project.
 
-• Database Developer - Provides database developing.
+*  Database Developer - Provides database developing.
 
-• Project Advisor - Provides project advisement and support.
+*  Project Advisor - Provides project advisement and support.
 
-**6.2	STAKEHOLDERS (INTERNAL AND EXTERNAL)**
+**STAKEHOLDERS (INTERNAL AND EXTERNAL)**
 
 **Internal:** 
 -	Owners; Human resources – employees; Management.
